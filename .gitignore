@@ -1,0 +1,11 @@
+# Ignorar ejecutables compilados de C
+cliente
+servidor
+cliente-auto
+cliente-manual
+*.o
+*.out
+
+# Ignorar archivos temporales de Python
+__pycache__/
+*.pyc
